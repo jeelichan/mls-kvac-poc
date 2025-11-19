@@ -1,0 +1,9 @@
+[package]
+name = "mls_kvac_poc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+openmls = "0.7.1"
+openmls_basic_credential = "0.4.1"
+openmls_rust_crypto = "0.4.1"

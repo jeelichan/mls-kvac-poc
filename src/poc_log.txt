@@ -1,0 +1,7 @@
+[MLS] Alice created a new group with epoch GroupEpoch(0)
+[MLS] Bob joined the group. Alice members = 2, Bob members = 2
+[MLS] Same epoch after join? true
+[KVAC] Proof verified ✔ user=Alice group=demo-group-1
+[APP] Alice plaintext: Hello Bob, this is MLS + (stub) KVAC PoC
+[APP] Ciphertext length: 185 bytes
+[APP] Bob decrypted: Hello Bob, this is MLS + (stub) KVAC PoC
